@@ -1,11 +1,12 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <meta name="description" content="Портфолио Эрика Саджая — управление проектами в e-commerce, промышленности и клиентских сервисах.">
 <title>Эрик Саджая — Project Manager</title>
+<script>try{if(localStorage.getItem('es-theme')==='light')document.documentElement.dataset.theme='light'}catch{}</script>
 <link rel="stylesheet" href="style.css">
 <script src="portfolio.js" defer></script>
 </head>
@@ -13,7 +14,7 @@
 <a class="skip" href="#cases">К проектам</a>
 <header class="header">
   <div class="header-inner">
-    <a class="wordmark" href="#top"><span class="monogram">ES</span><span>Erik Sadzhaya<small>PROJECT MANAGER</small></span></a>
+    <a class="wordmark" href="#top"><span class="monogram">ЭС</span><span>Эрик Саджая<small>PROJECT MANAGER</small></span></a>
     <nav aria-label="Навигация по портфолио"><a href="#cases">Кейсы</a><a href="#skills">Компетенции</a><a href="#contact">Контакты</a></nav>
     <button class="theme" type="button" aria-label="Переключить цветовую тему" aria-pressed="false"><span aria-hidden="true">◐</span></button>
   </div>
@@ -21,10 +22,9 @@
 <main class="container">
   <section class="hero" aria-labelledby="hero-heading">
     <div class="hero-copy">
-      <p class="eyebrow"><span class="status-dot"></span> Профессиональное портфолио</p>
       <h1 id="hero-heading">Эрик Саджая<span>Project Manager</span></h1>
-      <p class="intro">Управляю реализацией проектов на стыке бизнеса, технологий и операционных процессов. Перевожу бизнес-цели в требования, дорожные карты и измеримые результаты.</p>
-      <p>Опыт в e-commerce, нефтегазовой отрасли и ритейле. С 2025 года руковожу группой аналитиков в Ozon. Работаю с разработкой, бизнес-заказчиками и производственными командами.</p>
+      <p class="intro">Руководитель проектов с опытом запуска цифровых продуктов и трансформации производственных процессов. Управляю проектами от гипотезы до запуска.</p>
+      <p>Опыт работы в e-commerce, нефтегазовой отрасли, строительстве и ритейле.</p>
       <div class="actions"><a class="primary" href="#cases">Смотреть проекты</a><a class="secondary" href="#contact">Связаться</a></div>
     </div>
     <aside class="hero-panel" aria-label="Как я веду проекты">
@@ -38,20 +38,13 @@
       </ol>
     </aside>
   </section>
-  <section class="impact" aria-label="Результаты из резюме">
-    <div><strong>+30%</strong><span>производительность аналитической команды</span><small>Ozon</small></div>
-    <div><strong>32%</strong><span>маржинальность проекта за 9 месяцев</span><small>РусГазБурение</small></div>
-    <div><strong>7 млн ₽</strong><span>годовая экономия на запасах</span><small>«Фильтр»</small></div>
-    <p class="impact-note">Результаты из профессионального опыта. Метрики относятся к работе в указанных компаниях и не приписываются отдельным кейсам без подтверждения.</p>
-  </section>
-
   <section class="case-section" id="cases" aria-labelledby="case-heading">
-    <div class="section-heading"><p class="eyebrow">Избранные проекты</p><h2 id="case-heading">Как я реализую проекты</h2><p>От актуальных рекламных продуктов до комплексного производственного сервиса и цифровизации клиентского опыта.</p></div>
+    <div class="section-heading"><h2 id="case-heading">Реализованные проекты</h2></div>
     <div class="case-index" aria-label="Быстрый переход к кейсам">
       <a href="#msb"><b>Ozon</b><span>MSB · Локальная реклама</span></a>
-      <a href="#brands"><b>Ozon</b><span>Омниканальная реклама</span></a>
-      <a href="#ipm"><b>Газпром бурение</b><span>IPM · Комплексный сервис</span></a>
-      <a href="#garage"><b>Фильтр</b><span>Умный гараж</span></a>
+      <a href="#brands"><b>Ozon</b><span>Маркетинговые услуги</span></a>
+      <a href="#ipm"><b>ПАО «Газпром»</b><span>IPM · Комплексный сервис</span></a>
+      <a href="#garage"><b>ООО «Фильтр»</b><span>Умный гараж</span></a>
     </div>
 
     <article id="msb" class="case">
@@ -85,7 +78,7 @@
 
     <article id="brands" class="case">
       <div class="case-top"><div class="case-tag blue"><span class="case-logo">O</span><span>Ozon · E-commerce<br><small>2025 — настоящее время</small></span></div><span class="industry">Развитие рекламного продукта</span></div>
-      <h3>Комплексная рекламная платформа для брендов</h3>
+      <h3>Маркетинговые услуги — рекламная платформа для брендов</h3>
       <p class="case-lead">Омниканальные решения для продвижения бренда: медийная реклама, телевидение и социальные сети в едином процессе планирования и оценки кампании.</p>
       <div class="case-layout">
         <div class="case-story">
@@ -96,24 +89,34 @@
           <a class="source-link" href="https://performance-help.ozon.ru/marketing-requests/media-kit-ozon" target="_blank" rel="noopener noreferrer">Публичное описание Media kit Ozon</a>
         </div>
         <div class="artifact" aria-labelledby="brands-demo">
-          <div class="artifact-header"><span class="artifact-icon">▤</span><div><p class="artifact-type">KANBAN · ПРИМЕР</p><h4 id="brands-demo">Backlog рекламного продукта</h4></div></div>
-          <p class="demo-note">Демонстрационная доска с примерами задач. Статусы условные.</p>
-          <div class="kanban">
-            <div class="lane"><div><b>К анализу</b><span>2</span></div><p><small>AD-101</small>Экономика пакетов</p><p><small>AD-102</small>Критерии KPI</p></div>
-            <div class="lane"><div><b>В работе</b><span>2</span></div><p><small>AD-103</small>Конструктор пакета</p><p><small>AD-104</small>Сбор событий</p></div>
-            <div class="lane"><div><b>Проверка</b><span>2</span></div><p><small>AD-105</small>A/B-эксперимент</p><p><small>AD-106</small>QA отчёта</p></div>
+          <div class="artifact-header"><span class="artifact-icon" aria-hidden="true">↻</span><div><p class="artifact-type">AGILE · ПРИМЕР</p><h4 id="brands-demo">Итерационный цикл разработки</h4></div></div>
+          <p class="demo-note">Пример двухнедельной итерации рекламного продукта. Задачи и сроки условные.</p>
+          <div class="sprint-goal"><small>Цель итерации</small><strong>Проверить возможность самостоятельного выбора рекламного пакета и расчёта его эффективности.</strong></div>
+          <ol class="agile-cycle" aria-label="Четыре этапа итерации Agile">
+            <li><div class="cycle-step"><span>1</span><b>Planning</b></div><p>Приоритетные задачи, критерии готовности и оценка трудозатрат.</p></li>
+            <li><div class="cycle-step"><span>2</span><b>Delivery</b></div><p>Разработка, аналитика, синхронизация команды и устранение блокеров.</p></li>
+            <li><div class="cycle-step"><span>3</span><b>Review</b></div><p>Демонстрация результата бизнесу, QA и проверка метрик.</p></li>
+            <li><div class="cycle-step"><span>4</span><b>Retrospective</b></div><p>Разбор обратной связи, улучшение процесса и актуализация backlog.</p></li>
+          </ol>
+          <div class="iteration-loop"><span aria-hidden="true">↻</span><div><b>Следующая итерация</b><small>Обратная связь влияет на приоритеты и состав следующего спринта.</small></div></div>
+          <div class="backlog">
+            <h5>Фрагмент product backlog</h5>
+            <p class="backlog-intro">Очередность по бизнес-ценности и зависимостям. Пример критериев приёмки.</p>
+            <div class="backlog-item"><span class="priority p1">P1</span><div><b>Конфигуратор рекламных пакетов</b><small>Готовность: пользователь выбирает каналы, видит состав и стоимость пакета.</small></div></div>
+            <div class="backlog-item"><span class="priority p1">P1</span><div><b>События и аналитика кампании</b><small>Готовность: охваты, показы и конверсии корректно попадают в отчёт.</small></div></div>
+            <div class="backlog-item"><span class="priority p2">P2</span><div><b>Проверка гипотез наполнения</b><small>Готовность: согласованы дизайн A/B-теста, метрика успеха и критерии решения.</small></div></div>
           </div>
           <details><summary>Матрица ответственности (пример RACI)</summary>
             <div class="table-wrap"><table><thead><tr><th>Задача</th><th>PM</th><th>Tech</th><th>BI</th><th>Бизнес</th></tr></thead><tbody><tr><td>Цели и scope</td><td>R</td><td>C</td><td>C</td><td>A</td></tr><tr><td>Разработка</td><td>A</td><td>R</td><td>C</td><td>I</td></tr><tr><td>Метрики и отчёт</td><td>A</td><td>C</td><td>R</td><td>I</td></tr><tr><td>Приёмка</td><td>R</td><td>C</td><td>C</td><td>A</td></tr></tbody></table></div>
             <p class="legend">R — исполнитель, A — ответственный за итог, C — консультирует, I — информируется.</p>
           </details>
-          <div class="tags"><span>Kanban</span><span>Jira</span><span>Confluence</span><span>A/B-тесты</span></div>
+          <div class="tags"><span>Agile</span><span>Sprint Planning</span><span>Backlog</span><span>Jira</span><span>Confluence</span><span>A/B-тесты</span></div>
         </div>
       </div>
     </article>
 
     <article id="ipm" class="case">
-      <div class="case-top"><div class="case-tag navy"><span class="case-logo">IPM</span><span>Газпром бурение · Нефтегазовая отрасль<br><small>2022 — 2025</small></span></div><span class="industry">Запуск производственного направления</span></div>
+      <div class="case-top"><div class="case-tag navy"><span class="case-logo">IPM</span><span>ПАО «Газпром» · Нефтегазовая отрасль<br><small>2022 — 2025</small></span></div><span class="industry">Запуск производственного направления</span></div>
       <h3>IPM — интегрированное управление строительством скважин</h3>
       <p class="case-lead">Комплексный сервис (Integrated Project Management), объединяющий этапы бурения, инженерное сопровождение, обеспечение материалами, логистику и взаимодействие подрядчиков в едином проекте.</p>
       <div class="case-layout">
@@ -122,20 +125,22 @@
           <h4>Мой вклад</h4>
           <ul><li>Сравнивал технологические и экономические сценарии, последовательность операций и варианты привлечения подрядчиков.</li><li>Участвовал в выборе приоритетных работ, формировании дорожной карты и план-факт контроле стоимости работ, CAPEX/OPEX и ресурсов.</li><li>Прорабатывал требования к дашбордам стадии строительства, материалов и запасов; согласовывал с производством и разработкой.</li><li>Участвовал в стандартизации подходов и подготовке экономики коммерческого предложения.</li></ul>
           <h4>Результат</h4><p>Формирование модели нового направления с нуля — от проверки производственных гипотез до стандартизации процессов и коммерциализации услуг. Масштабирование проектной структуры и координации подрядчиков.</p>
-          <p class="context-note">Работа в ГазЭнергоСервис и РусГазБурение в рамках нефтегазовых проектов. Официальное описание IPM относится к портфелю услуг «Газпром бурение».</p>
-          <a class="source-link" href="https://www.burgaz.ru/category/uslugi/" target="_blank" rel="noopener noreferrer">Публичное описание IPM от «Газпром бурение»</a>
+          <p class="context-note">Участие в проекте через ГазЭнергоСервис и РусГазБурение.</p>
+          <a class="source-link" href="https://www.burgaz.ru/category/uslugi/" target="_blank" rel="noopener noreferrer">Публичное описание комплексного сервиса IPM</a>
         </div>
         <div class="artifact" aria-labelledby="ipm-demo">
-          <div class="artifact-header"><span class="artifact-icon">≋</span><div><p class="artifact-type">EARNED VALUE MANAGEMENT · ДЕМО</p><h4 id="ipm-demo">Контроль стоимости и сроков</h4></div></div>
-          <p class="demo-note">Интерактивный расчёт на условных данных, млн ₽. Измените параметры.</p>
-          <form id="evm" class="evm-control">
-            <label>Плановая стоимость (PV)<input type="number" name="pv" min="1" max="100000" step="1" value="100" required inputmode="decimal"></label>
-            <label>Освоенный объём (EV)<input type="number" name="ev" min="0" max="100000" step="1" value="90" required inputmode="decimal"></label>
-            <label>Фактическая стоимость (AC)<input type="number" name="ac" min="1" max="100000" step="1" value="95" required inputmode="decimal"></label>
-          </form>
-          <div class="evm-result" aria-live="polite"><div><span>SPI · сроки</span><strong id="spi">0,90</strong></div><div><span>CPI · бюджет</span><strong id="cpi">0,95</strong></div><p id="evm-message">Темп ниже плана, затраты выше стоимости выполненных работ.</p></div>
-          <div class="bar-compare" aria-label="Визуальное сравнение EVM"><div><span>PV</span><i id="pvbar"></i></div><div><span>EV</span><i id="evbar"></i></div><div><span>AC</span><i id="acbar"></i></div></div>
-          <p class="legend">SPI = EV / PV · CPI = EV / AC. Значение ниже 1 требует анализа причин.</p>
+          <div class="artifact-header"><span class="artifact-icon" aria-hidden="true">▥</span><div><p class="artifact-type">WATERFALL · ROADMAP</p><h4 id="ipm-demo">Этапы запуска производственного направления</h4></div></div>
+          <p class="demo-note">Каскадная модель: следующий этап начинается после приёмки результата предыдущего. Сроки условные, не фактический график проекта.</p>
+          <div class="waterfall" aria-label="Демонстрационная дорожная карта Waterfall на 12 недель">
+            <div class="wf-head"><b>Этап и контрольная точка</b><div><span>1</span><span>4</span><span>8</span><span>12</span></div></div>
+            <div class="wf-row"><div class="wf-text"><b>1. Инициация</b><small>Согласован business case</small></div><div class="wf-time"><div class="wf-track"><i style="--start:1;--span:2"></i></div><span>Нед. 1–2</span></div></div>
+            <div class="wf-row"><div class="wf-text"><b>2. Проектирование</b><small>Утверждены технология, смета и график</small></div><div class="wf-time"><div class="wf-track"><i style="--start:3;--span:2"></i></div><span>Нед. 3–4</span></div></div>
+            <div class="wf-row"><div class="wf-text"><b>3. Мобилизация</b><small>Подрядчики, оборудование и материалы готовы</small></div><div class="wf-time"><div class="wf-track"><i style="--start:5;--span:2"></i></div><span>Нед. 5–6</span></div></div>
+            <div class="wf-row"><div class="wf-text"><b>4. Реализация и пилот</b><small>Проверены операции, стоимость и качество</small></div><div class="wf-time"><div class="wf-track"><i style="--start:7;--span:4"></i></div><span>Нед. 7–10</span></div></div>
+            <div class="wf-row"><div class="wf-text"><b>5. Приёмка и тиражирование</b><small>Согласован стандарт и коммерческая модель</small></div><div class="wf-time"><div class="wf-track"><i class="wf-final" style="--start:11;--span:2"></i></div><span>Нед. 11–12</span></div></div>
+            <div class="wf-legend"><span><i></i>Этап</span><span><i class="gate-key"></i>Контрольная точка</span></div>
+          </div>
+          <div class="dependency-callout"><b>Управление критическим путём</b><p>При задержке поставки оборудования пересматриваю зависимые этапы, оцениваю влияние на сроки и CAPEX/OPEX, согласовываю изменения до перехода к следующим работам.</p></div>
           <details><summary>Пример реестра рисков и мер</summary><div class="risk-list"><div><b>Задержка поставки оборудования</b><span>Высокий</span><p>Буфер поставки, альтернативный поставщик, пересмотр критического пути.</p></div><div><b>Рост стоимости работ</b><span>Средний</span><p>План-факт контроль, сверка объёмов, согласование изменений бюджета.</p></div><div><b>Несогласованность подрядчиков</b><span>Средний</span><p>Единый график зависимостей, ответственные и контрольные точки.</p></div></div></details>
           <div class="tags"><span>Waterfall</span><span>Critical Path</span><span>CAPEX / OPEX</span><span>Risk Management</span></div>
         </div>
@@ -143,7 +148,7 @@
     </article>
 
     <article id="garage" class="case">
-      <div class="case-top"><div class="case-tag amber"><span class="case-logo">F</span><span>Компания «Фильтр» · Retail / Automotive<br><small>2020 — 2022</small></span></div><span class="industry">Цифровая трансформация сервиса</span></div>
+      <div class="case-top"><div class="case-tag amber"><span class="case-logo">F</span><span>ООО «Фильтр» · Retail / Automotive<br><small>2020 — 2022</small></span></div><span class="industry">Цифровая трансформация сервиса</span></div>
       <h3>«Умный гараж» — цифровая история обслуживания автомобиля</h3>
       <p class="case-lead">Единая база выполненных работ и сервис для клиентов автосервисов с доступом к истории обслуживания, рекомендациям и записи.</p>
       <div class="case-layout">
@@ -164,18 +169,18 @@
       </div>
     </article>
   </section>
-  <section id="skills" class="skills" aria-labelledby="skills-heading">
-    <div class="section-heading"><p class="eyebrow">Методы и инструменты</p><h2 id="skills-heading">Компетенции Project Manager</h2><p>Покрываю жизненный цикл проекта, от формирования требований до запуска и контроля результата.</p></div>
+  <section id="skills" class="skills" aria-label="Методы и инструменты">
+
     <div class="skills-grid">
-      <div><h3>Управление проектами</h3><ul><li>Agile · Kanban · Waterfall</li><li>Project Life Cycle · Roadmap · WBS</li><li>Оценка трудозатрат и ресурсов</li><li>Критический путь и контроль сроков</li><li>Risk · Change · Acceptance Management</li></ul></div>
+      <div><h3>Методы и инструменты управления проектами</h3><ul><li>Agile · Kanban · Waterfall</li><li>Project Life Cycle · Roadmap · WBS</li><li>Оценка трудозатрат и ресурсов</li><li>Критический путь и контроль сроков</li><li>Risk · Change · Acceptance Management</li></ul></div>
       <div><h3>Финансы и аналитика</h3><ul><li>CAPEX / OPEX · EVM</li><li>План-факт анализ · Business Case</li><li>Commercial Pricing</li><li>SQL · Power BI · Apache Superset</li><li>A/B-тестирование и KPI</li></ul></div>
-      <div><h3>Коммуникация и delivery</h3><ul><li>Leadership · Strategic Thinking</li><li>Stakeholder Management</li><li>Conflict Management · Problem Solving</li><li>Jira · Miro · Confluence</li><li>Codex · Claude Code</li></ul></div>
+      <div><h3>Коммуникации и Delivery</h3><ul><li>Leadership · Strategic Thinking</li><li>Stakeholder Management</li><li>Conflict Management · Problem Solving</li><li>Jira · Miro · Confluence</li><li>Codex · Claude Code</li></ul></div>
     </div>
   </section>
   <section id="contact" class="contact">
-    <div><p class="eyebrow">Контакты</p><h2>Обсудим ваш проект</h2><p>Эрик Саджая · Project Manager</p></div>
-    <div class="contact-links"><a href="mailto:zzk.erk@yandex.ru">zzk.erk@yandex.ru</a><a href="https://t.me/zzkerk" target="_blank" rel="noopener noreferrer">Telegram · @zzkerk</a></div>
+    <h2>Контакты</h2>
+    <div class="contact-links"><div><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M3 5h18v14H3z M3 6l9 7 9-7"/></svg><span>Почта</span> <a href="mailto:zzk.erk@yandex.ru">zzk.erk@yandex.ru</a></div><div><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M2 10L22 2l-7 20-4-8-9-4z M11 14L22 2"/></svg><span>Telegram</span> <a href="https://t.me/zzkerk" target="_blank" rel="noopener noreferrer">@zzkerk</a></div><div><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M5 3h4l2 5-3 2q2 5 7 7l2-3 5 2v4q-1 2-5 1Q5 18 3 7q-1-4 2-4z"/></svg><span>Телефон</span> <a href="tel:+79994230038">+7 (999) 423-00-38</a></div></div>
   </section>
-  <footer><span>© Erik Sadzhaya · Project Manager</span><span>Демонстрационные артефакты содержат условные данные и не являются внутренними документами работодателей.</span><a href="#top">Наверх ↑</a></footer>
+  <footer><span>© Эрик Саджая · Project Manager</span><span>Демонстрационные артефакты содержат условные данные и не являются внутренними документами работодателей.</span><a href="#top">Наверх ↑</a></footer>
 </main>
 </body></html>

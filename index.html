@@ -9,7 +9,7 @@ nav a:first-child:before{content:'';display:inline-block;width:12px;height:12px;
 .row{transition:padding .2s,color .2s}.row:hover{padding-left:8px}.row b,h1{text-wrap:balance}h1{letter-spacing:-.045em}.hero p{max-width:490px}article p{line-height:1.7}a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:4px}nav button{width:44px;height:44px}input[type=range]{height:30px;margin:0}label{display:grid;grid-template-columns:1fr auto;gap:6px}input{grid-column:1/-1}output{font-weight:bold;color:var(--accent)}
 @media(max-width:800px){nav{display:grid;grid-template-columns:auto 1fr auto auto;padding:12px 0;gap:4px 12px}nav a:first-child{grid-column:1/4}nav button{grid-column:4;grid-row:1}nav a:nth-child(4){grid-column:3/5;justify-self:end}nav a{display:flex;align-items:center;min-height:44px}section.hero{padding:32px 0 12px}.hero svg{height:clamp(128px,40vw,230px);object-fit:cover}.links{gap:16px;font-size:15px}.links a{min-height:44px;display:flex;align-items:center}.row{padding:18px 0;gap:4px 12px}article.grid{align-items:stretch;padding:14px 0}article h3{margin:12px 0}article p{margin:0 0 12px}h2{font-size:30px}footer{margin-top:34px}#result{padding:22px}#result b{font-size:29px}label{margin:12px 0}}
 @media(max-width:400px){nav{font-size:13px;column-gap:6px}.links{gap:6px;flex-direction:column;align-items:start}.hero h1{font-size:32px}}
-</style></head><body>
+</style></head><body class="dark"><script>try{if(localStorage.getItem('es-theme')==='light')document.body.classList.remove('dark')}catch{}</script>
 <nav><a href="#home">Erik Sadzhaya</a><a href="project-manager/">Проекты</a><a href="#lab">Лаборатория</a><a href="#contact">Связаться ↗</a><button aria-label="Сменить тему" onclick="document.body.classList.toggle('dark')">◐</button></nav>
 <main></main><footer id="contact"><strong>Эрик Саджая</strong><a href="mailto:zzk.erk@yandex.ru">zzk.erk@yandex.ru ↗</a><a href="https://t.me/zzkerk">Telegram ↗</a></footer>
 <script>
@@ -43,7 +43,7 @@ else m.innerHTML=hero('Портфолио / Erik Sadzhaya','Эрик Саджа�
 document.title=m.querySelector('h1').innerText+' — Erik Sadzhaya';if(k==='contact')document.querySelector('footer').scrollIntoView();else scrollTo(0,0)}
 onhashchange=render;render()
 const theme=document.querySelector('nav button')
-try{document.body.classList.toggle('dark',localStorage.getItem('es-theme')==='dark')}catch{}
+
 function syncTheme(){const dark=document.body.classList.contains('dark');theme.setAttribute('aria-pressed',String(dark));theme.textContent=dark?'☀':'◐'}
 syncTheme();theme.addEventListener('click',()=>{syncTheme();try{localStorage.setItem('es-theme',document.body.classList.contains('dark')?'dark':'light')}catch{}})
 </script></body></html>
